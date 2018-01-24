@@ -30,4 +30,4 @@ Capture the Console outouts as an image, or Copy them as a text.
 
 ### 4. Report the problem as a new issue
 
-Finally, register the problem as a new issue to the [issue list page](https://github.com/yoichiro/chromeos-filesystem-onedrive/issues).
+Finally, register the problem as a new issue to the [issue list page](https://github.com/rooey/chromeos-filesystem-onedrive/issues).
